@@ -59,13 +59,14 @@
     { t: "Council of Ministers", u: "government.html#ministers", d: "The government of the Union and its ministries.", k: "government ministers premier council cabinet ministries" },
     { t: "Constitutional Court", u: "government.html#court", d: "Judicial review and the protection of the Union Treaty.", k: "court justice law constitution review" },
     { t: "Citizenship and rights", u: "government.html#citizenship", d: "Union and republic citizenship, movement and language rights.", k: "citizenship passport rights language movement" },
-    { t: "Political parties", u: "government.html#parties", d: "The ruling market socialists, the three opposition parties, and how to found a party.", k: "parties party system market socialists eco marxist council communist leninist ruling opposition application founding join" },
+    { t: "The Communist Party", u: "government.html#parties", d: "The leading role of the Communist Party of the Soviet Union, its platforms and how to join.", k: "party communist cpsu marxist leninist ruling platform congress politburo membership join" },
     { t: "The fifteen republics", u: "republics.html", d: "Capitals, populations and the status of each constituent republic.", k: "republics russia ukraine belarus kazakhstan georgia armenia azerbaijan baltic moldova central asia" },
-    { t: "Economy of the Union", u: "economy.html", d: "The socialist market model, key sectors and current indicators.", k: "economy gdp ruble industry agriculture trade reform market" },
+    { t: "Economy of the Union", u: "economy.html", d: "The planned economy, the Plan Network, key sectors and current indicators.", k: "economy gdp ruble industry agriculture trade planning plan network ogas gosplan cybernetics" },
+    { t: "Cybernetics and the plan", u: "union.html#cybernetics", d: "How the Plan Network computes the national plan, and why the Party calls it cyber-socialism.", k: "cybernetics ogas plan network cyber socialism computing planning" },
     { t: "Citizen services", u: "services.html", d: "Passports, housing, work, family, education, business, travel and health.", k: "services passport housing pension benefits permits documents apply" },
     { t: "Passport and registration", u: "services.html#identity", d: "Internal passport, Union passport and propiska registration.", k: "passport propiska registration identity documents" },
     { t: "Housing and utilities", u: "services.html#housing", d: "Housing queue registration, privatisation and tariff appeals.", k: "housing flat apartment queue utilities rent privatisation" },
-    { t: "Pensions and labour records", u: "services.html#work", d: "Labour book, pension record and employment exchange.", k: "pension work labour book employment job wages" },
+    { t: "Pensions and labour records", u: "services.html#work", d: "Labour book, pension record and work placement.", k: "pension work labour book employment job wages placement retraining" },
     { t: "Chronicle of the Union", u: "news.html", d: "Official communiqués, decrees and sessions of the Supreme Soviet.", k: "news chronicle decrees announcements press 2026" },
     { t: "About this portal", u: "about.html", d: "How the portal is published and what kind of project it belongs to.", k: "about editorial note disclaimer mock government roleplay discord" }
   ];
